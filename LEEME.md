@@ -7,14 +7,15 @@ Sitio estático (HTML + CSS + JS). No requiere base de datos ni compilar nada.
 2. Edita `assets/js/config.js`:
    - `whatsapp`: número en formato internacional sin "+" (ej. 56998951625)
    - `email`: correo de contacto
-   - `formEndpoint`: URL de un servicio de formularios (ej. Formspree: https://formspree.io/f/xxxx).
-     Si queda vacío, el formulario abre el correo del cliente (mailto) y el botón de WhatsApp envía el mensaje armado.
 3. En `sitemap.xml` y `robots.txt` el dominio es https://sayme.cl; cámbialo si es otro.
 4. `.htaccess` sirve para Apache (compresión, caché, 404). En Nginx, replica esas reglas en el server block.
 
+## Contacto
+No hay formulario (evita spam y phishing): todos los botones de contacto y cotización abren WhatsApp directo. `contacto.html` se eliminó y `.htaccess` responde 410 para sacarla de Google.
+
 ## Páginas
 index, fibra-optica, redes-de-datos, infraestructura-canalizacion, cctv-seguridad, redes-cisco, wifi,
-control-de-acceso, equipamiento-ti, proyectos, nosotros, contacto, 404.
+control-de-acceso, equipamiento-ti, proyectos, nosotros, 404.
 
 ## Objetos 3D (Three.js local, sin internet)
 assets/js/: cable.js, camera.js, scene-*.js (uno por servicio) y ring.js (carrusel de clientes).

@@ -169,14 +169,6 @@ table.spec{width:100%;border-collapse:collapse;background:#fff;font-size:.98rem}
 .cta-band .btn:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
 .cta-band .btn.wa{background:var(--wa-d);color:#fff;border-color:var(--wa-d)}
 
-/* CONTACTO */
-.cform{display:grid;gap:16px}
-.cform .r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.cform label{display:grid;gap:6px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.cform input,.cform select,.cform textarea{font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;color:var(--text);padding:13px 14px;border:1px solid var(--line);background:#fff;border-radius:0;width:100%}
-.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--teal);border-color:var(--teal)}
-.cform textarea{min-height:140px;resize:vertical}
-.cform .hp{position:absolute;left:-9999px}
 .form-status{min-height:1.4em;font-size:.95rem}
 .form-status.ok{color:var(--accent)}.form-status.err{color:#b3261e}
 .fbtn{display:flex;gap:12px;flex-wrap:wrap}
@@ -229,7 +221,6 @@ table.spec{width:100%;border-collapse:collapse;background:#fff;font-size:.98rem}
   .two,.proj{grid-template-columns:1fr;gap:28px}.proj:nth-child(even) .ph{order:0}
   .arch .row{grid-template-columns:1fr}
   .stage{height:340px}
-  .cform .r2{grid-template-columns:1fr}
   .wa-fab span{display:none}.wa-fab{padding:13px}
 }
 @media (max-width:620px){.g2,.g3,.g4,.pgrid,.certs{grid-template-columns:1fr}.ftr .cols{grid-template-columns:1fr}}
