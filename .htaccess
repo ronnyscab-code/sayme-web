@@ -1,6 +1,8 @@
 # Apache: página 404, compresión y caché. Si usas Nginx u otro servidor, ignora este archivo (ver LEEME.md).
 ErrorDocument 404 /404.html
 DirectoryIndex index.html
+# Página de contacto retirada (se eliminó el formulario): 410 para que los buscadores la saquen del índice
+Redirect gone /contacto.html
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/json
 </IfModule>
