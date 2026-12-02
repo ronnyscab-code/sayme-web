@@ -11,7 +11,7 @@ Sitio estático (HTML + CSS + JS). No requiere base de datos ni compilar nada.
 4. `.htaccess` sirve para Apache (compresión, caché, 404). En Nginx, replica esas reglas en el server block.
 
 ## Contacto
-No hay formulario (evita spam y phishing): todos los botones de contacto y cotización abren WhatsApp directo. `contacto.html` se eliminó y `.htaccess` responde 410 para sacarla de Google.
+No hay formulario (evita spam y phishing): todos los botones de contacto y cotización abren WhatsApp directo. `contacto.html` queda solo como redirección a WhatsApp (noindex, fuera del sitemap); en Apache lo hace `.htaccess`.
 
 ## Páginas
 index, fibra-optica, redes-de-datos, infraestructura-canalizacion, cctv-seguridad, redes-cisco, wifi,
