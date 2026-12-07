@@ -190,6 +190,15 @@ footer{padding:72px 0 56px}
 @media (prefers-reduced-motion:reduce){.bn-track{scroll-behavior:auto}}
 
 .nbadge{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;background:var(--navy);color:#fff;padding:3px 9px}
+/* banner Codelco con Claudio */
+.bn-claudio>img.cl-foto{position:absolute;top:0;right:7%;left:auto;width:auto;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.bn-claudio .bn-shade{background:var(--navy);z-index:-1}
+.bn-claudio{background:var(--navy);isolation:isolate}
+.bn-claudio .bn-text{padding-top:14px;padding-bottom:30px;gap:8px}
+.bn-claudio h2{font-size:clamp(1.3rem,2vw,1.9rem)}
+.cl-wa{position:absolute;inset:0;z-index:3}
+.bn-claudio .bn-text.wrap{position:static;margin-top:auto}
+@media (max-width:900px){.bn-claudio>img.cl-foto{right:0;width:100%;object-position:70% 15%;-webkit-mask-image:none;mask-image:none}.bn-claudio .bn-shade{z-index:1;background:linear-gradient(0deg,rgba(14,29,50,.95) 0%,rgba(14,29,50,.7) 45%,rgba(14,29,50,0) 75%)}.bn-claudio{height:360px}.bn-claudio .bn-text.wrap{position:relative}}
 </style>
 </head>
 <body>
@@ -232,7 +241,7 @@ footer{padding:72px 0 56px}
 
 <!-- Banner de novedades: 8 diapositivas con escenas del equipo (ilustraciones), 3 fotos por diapositiva -->
 <section class="banner" id="banner" aria-roledescription="carrusel" aria-label="Novedades de SAYME"><div class="bn-track">
-<article class="bn-slide" aria-label="1 de 9"><div class="bn-pics"><img src="assets/img/equipo/e37.png" alt="Escena de trabajo en terreno del equipo SAYME"><img src="assets/img/equipo/e39.png" alt="Escena de trabajo en terreno del equipo SAYME"><img src="assets/img/equipo/e26.png" alt="Escena de trabajo en terreno del equipo SAYME"></div><div class="bn-shade"></div><div class="bn-text wrap"><img src="assets/img/clientes/codelco.png" alt="Codelco" style="position:static;display:block;height:46px;width:auto;object-fit:contain;margin-bottom:8px"><h2>Suministros para Codelco</h2><p>Proveedor inscrito en su portal de compras. <a href="equipamiento-ti.html#codelco" style="color:#fff;text-decoration:underline">Ver atención &rarr;</a></p></div></article>
+<article class="bn-slide bn-claudio" aria-label="1 de 9"><img class="cl-foto" src="assets/img/equipo/claudio-codelco.png" alt="Claudio Espinoza, representante de SAYME para Codelco"><div class="bn-shade"></div><div class="bn-text wrap"><img src="assets/img/clientes/codelco.png" alt="Codelco" style="position:static;display:block;height:34px;width:auto;object-fit:contain"><h2>Suministros para Codelco</h2><p>Habla directo con <b>Claudio Espinoza</b>, nuestro representante.</p><a class="cl-wa" href="https://wa.me/56998951625?text=Hola%20SAYME%2C%20tengo%20una%20consulta%20de%20Codelco." data-wa="Hola SAYME, tengo una consulta de Codelco." target="_blank" rel="noopener" aria-label="Consultar por Codelco por WhatsApp"></a></div></article>
 <article class="bn-slide" aria-label="2 de 9"><div class="bn-pics"><img src="assets/img/equipo/e47.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"><img src="assets/img/equipo/e26.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"><img src="assets/img/equipo/e37.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"></div><div class="bn-shade"></div><div class="bn-text wrap"><span class="nbadge">Equipo</span><h2>Así trabajamos en terreno</h2><p>Levantamiento de proyecto, planos y coordinación de cuadrillas en cada obra.</p></div></article>
 <article class="bn-slide" aria-label="3 de 9"><div class="bn-pics"><img src="assets/img/equipo/e40.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"><img src="assets/img/equipo/e29.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"><img src="assets/img/equipo/e31.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"></div><div class="bn-shade"></div><div class="bn-text wrap"><span class="nbadge">Redes</span><h2>Redes que se miden antes de entregar</h2><p>Configuración de equipos, mapas de cobertura y certificación de cada punto.</p></div></article>
 <article class="bn-slide" aria-label="4 de 9"><div class="bn-pics"><img src="assets/img/equipo/e30.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"><img src="assets/img/equipo/e41.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"><img src="assets/img/equipo/e42.png" alt="Escena de trabajo en terreno del equipo SAYME" loading="lazy"></div><div class="bn-shade"></div><div class="bn-text wrap"><span class="nbadge">Fibra óptica</span><h2>Empalmes y mediciones de fibra</h2><p>Fusión, OTDR y certificación de enlaces de cobre y fibra.</p></div></article>
